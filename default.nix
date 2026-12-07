@@ -1,7 +1,7 @@
 { pkgs ? import <nixpkgs> {} }:
 pkgs.stdenvNoCC.mkDerivation {
   pname = "gnome-shell-extension-keyslot";
-  version = "0.4.0";
+  version = "0.4.1";
   src = pkgs.lib.cleanSource ./.;
   dontBuild = true;
   nativeBuildInputs = [ pkgs.glib pkgs.gettext ];
@@ -24,7 +24,7 @@ pkgs.stdenvNoCC.mkDerivation {
   '';
   passthru.extensionUuid = "keyslot@neg-zero";
   meta = {
-    description = "Keyslot lock controls in GNOME 50 Quick Settings";
+    description = "Keyslot lock controls in GNOME 51 Quick Settings";
     license = pkgs.lib.licenses.gpl3Only;
     platforms = pkgs.lib.platforms.linux;
   };
